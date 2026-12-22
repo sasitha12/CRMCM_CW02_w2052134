@@ -1,0 +1,11 @@
+{
+  "source": "Yahoo Finance, retrieved with the yfinance library",
+  "ticker": "MSFT",
+  "extracted_utc": "2026-12-22 06:42 UTC",
+  "first_date": "2021-01-04",
+  "last_date": "2025-12-31",
+  "rows": 1255,
+  "price_field": "Adj Close",
+  "yfinance_version": "0.2.66",
+  "sha256": "3cf9081a60cd67a5620a774ee5ae33c839ad771caf2b9420ee4122973a4634e7"
+}
